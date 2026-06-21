@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "Tell me about the high courses."
+    },
+    {
+        "role": "assistant",
+        "content": "You're referring to online courses. There are many platforms offering high-level courses. Some popular ones include Coursera, edX, and Udemy. They offer a wide range of subjects, from data science and programming to business and arts. Would you like information on a specific course or subject?"
+    }
+]
